@@ -1,7 +1,9 @@
-## FLUX 프로젝트 현황판
+## Leafresh 프로젝트 현황판
 
-+ [FLUX_BackEnd](https://github.com/Flux2024/Flux_BackServer)
++ [Leafresh_BackEnd](https://github.com/Leafresh-2024/Leafresh-Backend)
 
-+ [FLUX_FrontEnd](https://github.com/Flux2024/Flux_FrontServer)
++ [Leafresh_FrontEnd](https://github.com/Leafresh-2024/Leafresh-Frontend)
+
++ [Leafresh_Flutter](https://github.com/Leafresh-2024/Leafresh-Flutter)
 
 <br>
