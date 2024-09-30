@@ -12,8 +12,8 @@
 4.diary table
 ![image](https://github.com/user-attachments/assets/e06152d9-7b36-4919-9d87-7f6804d17a01)
 
-5.comment table
-![image](https://github.com/user-attachments/assets/334112ae-1f55-4daa-bf05-2aa1bc92c555)
+5.Reply table
+![image](https://github.com/user-attachments/assets/cb94cdb0-7a61-41c5-b7d4-e7a2c34bd215)
 
 6.notice table
 ![image](https://github.com/user-attachments/assets/9ebda484-f168-4955-93d3-eda7d580d249)
@@ -31,6 +31,8 @@
 ![image](https://github.com/user-attachments/assets/2faa2c23-7d53-4dab-9af2-9dbce360df5f)
 
 11. chat table
+![image](https://github.com/user-attachments/assets/9f38b98b-0f7c-42df-9895-750a1cfe1af9)
+
 ---
 
 + 작성자 : 황정한
