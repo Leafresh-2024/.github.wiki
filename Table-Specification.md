@@ -1,29 +1,36 @@
-[테이블정의서](https://docs.google.com/spreadsheets/d/1SfvHfTbm96V3e-9h7X_ZVq0Umvx7DWBCFDaecGmYG-I/edit?usp=sharing)
+[테이블정의서][(https://docs.google.com/spreadsheets/d/1SfvHfTbm96V3e-9h7X_ZVq0Umvx7DWBCFDaecGmYG-I/edit?usp=sharin](https://docs.google.com/spreadsheets/d/1FcZLirbMWejSSnz8wj1V7AYHNRDZj3SgA-SjTsfjN3c/edit?gid=0#gid=0))
 
-# 유저테이블
-<img width="1599" alt="스크린샷 2024-07-18 오후 4 48 02" src="https://github.com/user-attachments/assets/10caea22-a16e-49b4-9be2-44a3660880c2">
+1.user table
+![image](https://github.com/user-attachments/assets/28392652-154d-4cab-b9bf-1fcf15b2485c)
 
-# 판매테이블
-<img width="1596" alt="스크린샷 2024-07-18 오후 4 48 15" src="https://github.com/user-attachments/assets/82b79d03-05f4-4bcb-89e3-732dc52f76a4">
+2.feed table
+![image](https://github.com/user-attachments/assets/9deae900-2213-43c1-9b7e-eca608407049)
 
-# 아티클테이블
-<img width="1597" alt="스크린샷 2024-07-18 오후 4 48 32" src="https://github.com/user-attachments/assets/00cae341-97fb-4850-83b7-b98ab8933d7a">
+3.sale table
+![image](https://github.com/user-attachments/assets/e6a0fad2-1918-4a71-a80d-b55336dd0a94)
 
-# 입찰테이블
-<img width="1598" alt="스크린샷 2024-07-18 오후 4 48 49" src="https://github.com/user-attachments/assets/91b1f4c3-6f6b-4d74-929b-7ffef16615e2">
+4.diary table
+![image](https://github.com/user-attachments/assets/e06152d9-7b36-4919-9d87-7f6804d17a01)
 
-# 댓글테이블
-<img width="1598" alt="스크린샷 2024-07-18 오후 4 48 59" src="https://github.com/user-attachments/assets/051301cf-63a3-45bb-b410-58a9d4e0a555">
+5.comment table
+![image](https://github.com/user-attachments/assets/334112ae-1f55-4daa-bf05-2aa1bc92c555)
 
-# 위시리스트테이블
-<img width="1598" alt="스크린샷 2024-07-18 오후 4 49 10" src="https://github.com/user-attachments/assets/eed4e548-0935-4f01-acf5-1f383b7342d0">
+6.notice table
+![image](https://github.com/user-attachments/assets/9ebda484-f168-4955-93d3-eda7d580d249)
 
-# 신고테이블
-<img width="1598" alt="스크린샷 2024-07-18 오후 4 50 09" src="https://github.com/user-attachments/assets/ce2c4d0d-496c-468a-ab5e-2b91b2fd9417">
+7.report table
+![image](https://github.com/user-attachments/assets/7ca4ffcd-08c5-4da0-84cb-f5f70bbc1b27)
 
-# 공지테이블
-<img width="1597" alt="스크린샷 2024-07-18 오후 4 53 14" src="https://github.com/user-attachments/assets/727b69d7-defe-4e5b-88e4-451b5cc7f610">
+8.banner table
+![image](https://github.com/user-attachments/assets/46ab632a-2bae-4c94-b6cb-0db03849b266)
 
+9.like table
+![image](https://github.com/user-attachments/assets/c22828d1-9055-4765-bcf3-5107b8525957)
+
+10.poefile table
+![image](https://github.com/user-attachments/assets/2faa2c23-7d53-4dab-9af2-9dbce360df5f)
+
+11. chat table
 ---
 
-+ 작성자 : 주순태
++ 작성자 : 황정한
