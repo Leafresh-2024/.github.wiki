@@ -203,4 +203,12 @@ pipeline {
     - 지금 빌드 클릭
 
 <img width="600" alt="스크린샷 2024-09-30 오후 12 01 05" src="https://github.com/user-attachments/assets/3464e608-6e2d-4d96-bb8d-2595f41e7a2b">
+<br><br>
 
+<img width="600" alt="스크린샷 2024-09-30 오후 12 14 05" src="https://github.com/user-attachments/assets/6f507a63-850d-4bdf-9efd-06306610088f">
+<br><br>
+
+<img width="600" alt="배포완료" src="https://github.com/user-attachments/assets/886e1aec-6f5f-4c86-b671-42215fac8086">
+<br><br>
+
+## 배포완료!
