@@ -79,7 +79,7 @@ micah.ns.cloudflare.com
     * 상단 메뉴에서 "도메인 관리"를 선택합니다.
     * 목록에서 이전하려는 도메인을 선택합니다.
 
-<img width="600" alt="가비아이관1" src="https://github.com/user-attachments/assets/255a1c28-25d1-4b40-b670-0762e2601b48">
+<img width="600" alt="가비아이관1" src="https://github.com/user-attachments/assets/2dad0a11-8e4a-4f81-8b00-21dc3be0cc8d">
 <br>
 
 * 네임서버 변경
