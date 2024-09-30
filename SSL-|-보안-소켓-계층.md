@@ -8,7 +8,7 @@
 <img width="600" alt="DNS 레코드 설정" src="https://github.com/user-attachments/assets/e815a597-4120-4ec6-a528-39903025574f">
 <br>
 
-    - 먼저 A타입의 레코드를 만들어준다
+    - A타입의 레코드를 만들어준다
 
         - 유형 : A | 이름 : leafresh.shop | IPv4 주소 : [ 공인 IP ] | 프록시: true | 와일드카드
 
@@ -17,5 +17,12 @@
         - 유형 : A | 이름 : api| IPv4 주소 : [ 공인 IP ] | 프록시: true | api 도메인
 
         - 유형 : A | 이름 : jenkins | IPv4 주소 : [ 공인 IP ] | 프록시: true | jenkins 도메인
+
+## 2. 원본서버
+
+<img width="600" alt="SSL 개요" src="https://github.com/user-attachments/assets/53283b3e-1b5c-4c3d-baa7-cc9362bf2a69">
+
+    - SSL/TLS 개요에서 암호화 Level을 전체(엄격)으로 설정
+
 
 
