@@ -51,3 +51,24 @@ docker logs [ Container-Id ]
 ### 6. 세팅완료!
 <img width="450" alt="스크린샷 2024-09-30 오전 10 15 32" src="https://github.com/user-attachments/assets/cff68b54-5158-46b0-88cd-78a67ef28172">
 <br>
+
+## 4. Pipeline을 구성하기 전에 Plugins, Tools, Credentials 세팅
+
+### 1. Docker Plugins 설치
+
+<img width="450" alt="스크린샷 2024-09-30 오전 10 19 08" src="https://github.com/user-attachments/assets/315325c3-bf91-4a64-bdcc-9fdc436661a0">
+
+* Available plugins | 1번
+
+* Docker 검색
+
+* Install에 체크 | 2번
+
+* Install 버튼클릭 | 3번 
+<br>
+
+### 2. Tools 세팅
+
+* Gradle 설정
+<img width="450" alt="스크린샷 2024-09-30 오전 10 30 16" src="https://github.com/user-attachments/assets/6c87797f-9a14-4df6-9c5b-b3210be47cf8">
+
