@@ -40,4 +40,49 @@
 
 <img width="600" alt="SSL 개요" src="https://github.com/user-attachments/assets/96f64b6e-bf38-48b9-801a-8b5e18ac0527">
 
+    - 유효기간은 15년 (Default)로 둔다.
+
+    - 저장후 나오는 원본 인증서와 개인키를 저장.
+
+## 3. NGINX 설정
+> SSL인증서를 설치하는 방법은 다양하게 있는데 본 프로젝트에서 사용한 방식인 NGINX로 설정하는 방법을 설명하겠다.
+
+### 1. Ubuntu 설치
+
+* [Microsoft Store 링크](https://apps.microsoft.com/detail/9pdxgncfsczv?rtc=1&hl=ko-kr&gl=KR)
+
+    - 윈도우 환경에서 NGINX를 사용하기 위해 Unbuntu를 설치해 준다.
+
+    - 첫 실행 시, 사용자 이름과 비밀번호를 설정하라는 메시지가 나타납니다. 
+
+    - 원하는 사용자 이름과 비밀번호를 입력합니다. (비밀번호 입력 시 화면에 표시되지 않으니 주의하세요)
+
+    - ubuntu 환경에서 붙여넣기는 마우스 우클릭이다!
+
+### 2. NGINX 설치
+
+1. 패키지 목록 업데이트
+
+```bash
+sudo apt update
+```
+
+2. NGINX 설치
+
+```bash
+// -y 옵션 때문에 자동으로 yes 선택
+sudo apt install nginx -y
+```
+
+3. Nginx 서비스 시작 및 확인
+
+```bash
+// 서비스 시작
+sudo service nginx start
+```
+
+```bash
+// 서비스 상태 확인
+sudo service nginx status
+```
 
