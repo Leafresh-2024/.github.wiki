@@ -46,6 +46,10 @@ $ ifconfig
     * 로그인 후 대시보드에서 "사이트 추가(Add a Site)" 버튼을 클릭합니다.
     * 이전하려는 도메인 이름을 입력하고 "추가(Add)"를 클릭합니다.
 
+<img width="600" alt="클라우드플레어1" src="https://github.com/user-attachments/assets/00a2682e-4b81-4e69-af28-9adaaa7dfc24">
+<br>
+<img width="600" alt="클라우드플레어2" src="https://github.com/user-attachments/assets/90595e0c-2a91-47b2-8cf8-c82299e6d64a">
+
 * 플랜 선택
     * 무료 플랜을 포함하여 원하는 플랜을 선택하고 "확인(Confirm)"을 클릭합니다.
 
@@ -60,8 +64,8 @@ $ ifconfig
 
 ```
 // 예시
-kara.ns.cloudflare.com
-todd.ns.cloudflare.com
+galilea.ns.cloudflare.com
+micah.ns.cloudflare.com
 ```
 
 * 이 네임서버 주소를 메모해 둡니다.
@@ -77,8 +81,8 @@ todd.ns.cloudflare.com
 * 네임서버 변경
     * 도메인 상세 페이지에서 "네임서버 관리" 또는 "네임서버 변경" 옵션을 찾습니다.
     * 현재 설정된 네임서버를 클라우드플레어에서 제공한 네임서버로 변경합니다.
-        * 네임서버 1: kara.ns.cloudflare.com
-        * 네임서버 2: todd.ns.cloudflare.com
+        * 네임서버 1: galilea.ns.cloudflare.com
+        * 네임서버 2: micah.ns.cloudflare.com
     * 변경 사항을 저장하고 확인합니다.
 
 ### 4. 변경 사항 전파 대기
