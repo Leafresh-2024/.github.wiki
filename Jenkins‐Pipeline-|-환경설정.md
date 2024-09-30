@@ -1,4 +1,4 @@
-# Jenkins Pipeline 구성방법
+# Jenkins | 환경설정
 
 ## 1. 먼저 도커데스크탑을 로컬에 인스톨한다  
 
