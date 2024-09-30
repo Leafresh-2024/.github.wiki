@@ -23,7 +23,7 @@
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins-%7C-Pipeline-Script">Jenkins | Pipeline Script</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Menu-Tree">Menu Tree | 메뉴 구조도</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Policy-Definition">Policy Definition | 정책정의서</a></li>
-<li><a href="https://github.com/Flux2024/.github/wiki/Style-Guide">Style Guide | 스타일 가이드</a></li>
+<li><a href="https://github.com/Leafresh-2024/.github/wiki/Style-Guide">Style Guide | 스타일 가이드</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Table-Specification">Table Specification | 테이블 정의서</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Tech-Stack">Tech Stack | 기술 스텍</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/UI-Design">UI Design | 화면정의서</a></li>
