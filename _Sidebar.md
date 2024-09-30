@@ -25,7 +25,7 @@
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Tech-Stack">Tech Stack | 기술 스텍</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/UI-Design">UI Design | 화면정의서 </a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Usecase-Diagram">Usecase Diagram | 유스케이스 다이어그램 </a></li>
-<li><a href="https://github.com/Leafresh-2024/.github/wiki/Wire-frame">Wireframe | 와이어프레임 1</a></li>
+<li><a href="https://github.com/Leafresh-2024/.github/wiki/Wire-frame">Wireframe | 와이어프레임 </a></li>
 </ul>
 
 <h2>🚀 Project Strategy</h2>
