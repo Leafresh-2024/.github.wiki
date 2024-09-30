@@ -250,4 +250,40 @@ sudo service nginx restart
 
 ### 4. 방화벽 허용
 
+1. UFW 방화벽의 상태확인
+```bash
+sudo ufw status
+```
 
+2. Nginx를 위한 방화벽 규칙 열기
+```bash
+// NGINX 프로필확인하기
+sudo ufw app list
+```
+
+```bash
+Available applications:
+  Nginx Full
+  Nginx HTTP
+  Nginx HTTPS
+  OpenSSH
+```
+
+```bash
+// HTTP와 HTTPS를 허용하기 위한 명령어
+sudo ufw allow 'Nginx Full'
+```
+
+3. 방화벽 설정 적용 확인
+```bash
+sudo ufw status
+```
+> Nginx Full, Nginx HTTP, 또는 Nginx HTTPS가 "ALLOW"로 표시되면 성공적으로 설정된 것이다.
+
+### 5. SSL 인증서 설치 완료
+
+> 이제 NGINX를 이용한 인증서 설치는 완료되었고 HTTPS://<도메인> 에 접속하여 문제없이 접속이 되는지 확인한다.
+
+---
+
++ 작성자 : 주순태
