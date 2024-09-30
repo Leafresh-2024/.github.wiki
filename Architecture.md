@@ -1,4 +1,4 @@
-![flux-architecture](https://github.com/user-attachments/assets/a4bb3a4b-a385-474e-809c-08ee1e335a00)
+![leafresh-architecture](https://github.com/user-attachments/assets/61c5378a-6b97-4e79-8181-c9a84b3ba709)
 
 ---
 
