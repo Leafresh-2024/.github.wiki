@@ -1,5 +1,4 @@
-![image](https://github.com/user-attachments/assets/00c264b2-7aea-4e55-a471-f09beb6a0e81)
-
+![image](https://github.com/user-attachments/assets/c412cda7-153f-4bd3-80c0-e0ba0ff3f5f3)
 ---
 
-+ 작성자 : 주순태
++ 작성자 : 황정한
