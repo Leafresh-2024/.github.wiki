@@ -22,7 +22,22 @@
 
 <img width="600" alt="SSL 개요" src="https://github.com/user-attachments/assets/53283b3e-1b5c-4c3d-baa7-cc9362bf2a69">
 
-    - SSL/TLS 개요에서 암호화 Level을 전체(엄격)으로 설정
+    - SSL/TLS 개요에서 암호화 Level을 전체(엄격)으로 설정한다.
 
+<img width="600" alt="SSL 개요" src="https://github.com/user-attachments/assets/96bbe1ba-3a3f-4e0f-ae32-3492faf5a09e">
+
+    - 에지인증서 탭의 SSL 인증서가 발급이 되어있는걸 확인한다.
+
+    - 항상 HTTPS 사용-> 사용
+
+    - TLS 1.3 -> 사용
+
+    - 자동 HTTPS 다시 쓰기 -> 사용
+
+<img width="600" alt="SSL 개요" src="https://github.com/user-attachments/assets/52eb9697-f420-41ed-a30e-a69c6d74b90c">
+
+    - 원본 서버의 인증서 생성을 누른후 위에 레코드설정 해놓은 도메인을 입력
+
+<img width="600" alt="SSL 개요" src="https://github.com/user-attachments/assets/96f64b6e-bf38-48b9-801a-8b5e18ac0527">
 
 
