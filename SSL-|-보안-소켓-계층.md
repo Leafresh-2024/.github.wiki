@@ -117,4 +117,130 @@ sudo chmod 600 /etc/nginx/ssl/origin-key.pem
 sudo chmod 644 /etc/nginx/ssl/origin.pem
 ```
 
+> Nginx에 SSL 설정 추가하기
+```bash
+// vi, nano 편집기를 이용하여 편집한다.
+sudo nano /etc/nginx/sites-available/default
+```
+
+```bash
+server {
+        listen 80;
+        server_name leafresh.shop www.leafresh.shop;
+
+        # 모든 HTTP 트래픽을 HTTPS로 리디렉션
+        return 301 https://$host$request_uri;
+}
+
+server {
+        listen 443 ssl;
+        server_name leafresh.shop www.leafresh.shop;
+
+        ssl_certificate /home/leafresh/cloudflare_ssl/origin.pem;
+        ssl_certificate_key /home/leafresh/cloudflare_ssl/origin.key;
+
+        ssl_protocols TLSv1.2 TLSv1.3;
+        ssl_ciphers HIGH:!aNULL:!MD5;
+
+        root /var/www/html;
+        index index.html index.htm;
+
+        location / {
+                try_files $uri $uri/ =404;
+        }
+}
+
+# api.leafresh.shop HTTP 서버 블록
+server {
+        listen 80;
+        server_name api.leafresh.shop;
+
+        # 모든 HTTP 트래픽을 HTTPS로 리디렉션
+        return 301 https://$host$request_uri;
+}
+
+# api.leafresh.shop HTTPS 서버 블록
+server {
+        listen 443 ssl;
+
+        server_name api.leafresh.shop;
+
+        ssl_certificate /home/leafresh/cloudflare_ssl/origin.pem;
+        ssl_certificate_key /home/leafresh/cloudflare_ssl/origin.key;
+
+        ssl_protocols TLSv1.2 TLSv1.3;
+        ssl_ciphers HIGH:!aNULL:!MD5;
+
+        # 프록시 설정
+        location / {
+                proxy_pass http://localhost:8081;
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Forwarded-Proto $scheme;
+
+
+                # 추가적인 프록시 설정 (옵션)
+                proxy_http_version 1.1;
+                proxy_set_header Connection "";
+                proxy_buffering off;
+        }
+
+         location /ws { # WebSocket 요청 경로
+                 proxy_pass http://localhost:8081; # Spring 서버 주소
+                 proxy_http_version 1.1;
+                 proxy_set_header Upgrade $http_upgrade;
+                 proxy_set_header Connection "upgrade";
+                 proxy_set_header Host $host;
+                 proxy_set_header X-Real-IP $remote_addr;
+                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                 proxy_set_header X-Forwarded-Proto $scheme;
+         }
+}
+
+# jenkins.leafresh.shop HTTP 서버 블록
+server {
+        listen 80;
+        server_name jenkins.leafresh.shop;
+
+        # 모든 HTTP 트래픽을 HTTPS로 리디렉션
+        return 301 https://$host$request_uri;
+}
+
+# jenkins.leafresh.shop HTTPS 서버 블록
+server {
+        listen 443 ssl;
+        server_name jenkins.leafresh.shop;
+
+        ssl_certificate /home/leafresh/cloudflare_ssl/origin.pem;
+        ssl_certificate_key /home/leafresh/cloudflare_ssl/origin.key;
+
+        ssl_protocols TLSv1.2 TLSv1.3;
+        ssl_ciphers HIGH:!aNULL:!MD5;
+
+        location / {
+                proxy_pass http://localhost:8080;
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Forwarded-Proto $scheme;
+
+
+                # 추가적인 프록시 설정 (옵션)
+                proxy_http_version 1.1;
+                proxy_set_header Connection "";
+                proxy_buffering off;
+        }
+}
+```
+
+> Nginx 설정 테스트 및 재시작
+```bash
+sudo nginx -t
+
+// nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+// nginx: configuration file /etc/nginx/nginx.conf test is successful
+// 문제가 없다면 위와 같은 문구 출력
+```
+
 
