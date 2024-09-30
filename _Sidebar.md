@@ -20,7 +20,7 @@
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Flow-Chart">Flow Chart | 흐름도 1</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Information-Architecture">Information Architecture | 정보 아키텍처 1</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins%E2%80%90Pipeline-%7C-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95">Jenkins | 환경설정</a></li>
-<li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins-%7C-Pipeline-Script">Jenkins | Pipeline Script</a></li>
+<li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins%E2%80%90Pipeline-%7C-Pipeline-Script">Jenkins | Pipeline Script</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Menu-Tree">Menu Tree | 메뉴 구조도 1</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Policy-Definition">Policy Definition | 정책정의서 1</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Style-Guide">Style Guide | 스타일 가이드</a></li>
