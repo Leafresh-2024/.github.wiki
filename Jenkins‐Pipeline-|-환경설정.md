@@ -16,7 +16,7 @@ docker pull jenkins/jenkins:lts
 
 - 그다음 받은 이미지를 실행시킨다.  **이때 Jenkins는 localhost:8080포트로 실행된다.**
 ```bash
-docker run -d -p 8080:8080 -p 50000:50000 --name myjenkins -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts
+docker run -d -p 8080:8080 -p 50000:50000 --name jenkins-leafresh -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts
 ```
 <br>
 
