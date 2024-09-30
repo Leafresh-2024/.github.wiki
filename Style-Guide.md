@@ -1,5 +1,5 @@
 # FLUX Style Guide
-![fluxstyleguide](https://github.com/user-attachments/assets/af23d797-2f54-4aa7-8f28-f14bb944d3eb)
+![leafresh-style](https://github.com/user-attachments/assets/1b278e9e-63c9-4112-a062-ca7ff2a5338b)
 
 ---
 
