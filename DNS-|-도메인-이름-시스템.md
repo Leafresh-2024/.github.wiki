@@ -49,6 +49,7 @@ $ ifconfig
 <img width="600" alt="클라우드플레어1" src="https://github.com/user-attachments/assets/00a2682e-4b81-4e69-af28-9adaaa7dfc24">
 <br>
 <img width="600" alt="클라우드플레어2" src="https://github.com/user-attachments/assets/90595e0c-2a91-47b2-8cf8-c82299e6d64a">
+<br>
 
 * 플랜 선택
     * 무료 플랜을 포함하여 원하는 플랜을 선택하고 "확인(Confirm)"을 클릭합니다.
@@ -78,12 +79,18 @@ micah.ns.cloudflare.com
     * 상단 메뉴에서 "도메인 관리"를 선택합니다.
     * 목록에서 이전하려는 도메인을 선택합니다.
 
+<img width="600" alt="가비아이관1" src="https://github.com/user-attachments/assets/255a1c28-25d1-4b40-b670-0762e2601b48">
+<br>
+
 * 네임서버 변경
     * 도메인 상세 페이지에서 "네임서버 관리" 또는 "네임서버 변경" 옵션을 찾습니다.
     * 현재 설정된 네임서버를 클라우드플레어에서 제공한 네임서버로 변경합니다.
         * 네임서버 1: galilea.ns.cloudflare.com
         * 네임서버 2: micah.ns.cloudflare.com
     * 변경 사항을 저장하고 확인합니다.
+
+<img width="600" alt="가비아이관2" src="https://github.com/user-attachments/assets/379f9181-67c6-4e2f-a26b-6b8f8342ca4c">
+<br>
 
 ### 4. 변경 사항 전파 대기
 * 네임서버 변경이 전 세계적으로 전파되기까지 최대 24~48시간이 소요될 수 있습니다.
