@@ -16,6 +16,7 @@
 <ul>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Architecture">Architecture | 프로젝트 아키텍처</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Domain-Driven-Design">DDD | 도메인 주도 설계 </a></li>
+<li><a href="https://github.com/Leafresh-2024/.github/wiki/DNS-%7C-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%9D%B4%EB%A6%84-%EC%8B%9C%EC%8A%A4%ED%85%9C">DNS | 도메인 이름 서비스 </a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Information-Architecture">Information Architecture | 정보 아키텍처 </a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins%E2%80%90Pipeline-%7C-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95">Jenkins | 환경설정</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins%E2%80%90Pipeline-%7C-Pipeline-Script">Jenkins | Pipeline Script</a></li>
