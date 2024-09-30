@@ -86,3 +86,35 @@ sudo service nginx start
 sudo service nginx status
 ```
 
+<img width="600" alt="NGINX 설치" src="https://github.com/user-attachments/assets/f4e7708d-4125-492c-bcaa-9fd72df3bf3f">
+
+    - 정상적으로 설치되어 실행되고 있는 모습
+
+### 3. SSL 인증서 설치
+
+1. 인증서 파일 저장
+> 먼저 원본서버에서 받아놓은 SSL 인증서 파일을 origin.pem (SSL 인증서 파일), <br>
+> 개인 키파일을 origin-key.pem (SSL 키 파일) 로 저장한다.
+
+2. 인증서 파일을 Ubuntu로 옮기기
+
+> 먼저 인증서파일을 저장하기 위한 경로를 생성
+```bash
+sudo mkdir -p /etc/nginx/ssl
+````
+<br>
+
+> 다운받은(저장한) 인증서파일이 Downloads 폴더에 존재한다면, 아래의 명령어로 저장한다.
+```bash
+cp /mnt/c/Users/<사용자명>/Downloads/origin.pem /etc/nginx/ssl
+cp /mnt/c/Users/<사용자명>/Downloads/origin-key.pem /etc/nginx/ssl
+```
+<br>
+
+> 복사한 파일들의 권한을 부여한다
+```bash
+sudo chmod 600 /etc/nginx/ssl/origin-key.pem
+sudo chmod 644 /etc/nginx/ssl/origin.pem
+```
+
+
