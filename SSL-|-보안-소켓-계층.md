@@ -104,20 +104,20 @@ sudo mkdir -p /etc/nginx/ssl
 ````
 <br>
 
-> 다운받은(저장한) 인증서파일이 Downloads 폴더에 존재한다면, 아래의 명령어로 저장한다.
+3. 다운받은(저장한) 인증서파일이 Downloads 폴더에 존재한다면, 아래의 명령어로 저장한다.
 ```bash
 cp /mnt/c/Users/<사용자명>/Downloads/origin.pem /etc/nginx/ssl
 cp /mnt/c/Users/<사용자명>/Downloads/origin-key.pem /etc/nginx/ssl
 ```
 <br>
 
-> 복사한 파일들의 권한을 부여한다
+4. 복사한 파일들의 권한을 부여한다
 ```bash
 sudo chmod 600 /etc/nginx/ssl/origin-key.pem
 sudo chmod 644 /etc/nginx/ssl/origin.pem
 ```
 
-> Nginx에 SSL 설정 추가하기
+5. Nginx에 SSL 설정 추가하기
 ```bash
 // vi, nano 편집기를 이용하여 편집한다.
 sudo nano /etc/nginx/sites-available/default
@@ -234,7 +234,7 @@ server {
 }
 ```
 
-> Nginx 설정 테스트 및 재시작
+6. Nginx 설정 테스트 및 재시작
 ```bash
 sudo nginx -t
 
@@ -242,5 +242,12 @@ sudo nginx -t
 // nginx: configuration file /etc/nginx/nginx.conf test is successful
 // 문제가 없다면 위와 같은 문구 출력
 ```
+
+7. Nginx 재시작
+```bash
+sudo service nginx restart
+```
+
+### 4. 방화벽 허용
 
 
