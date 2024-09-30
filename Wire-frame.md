@@ -1,6 +1,6 @@
-[프로젝트 와이어 프레임](https://www.figma.com/design/S13VWlt0WyyU9MjR1o5sg6/Untitled?node-id=0-1&t=WBZVfZM7WvX3GfVN-0)
+[프로젝트 와이어 프레임](https://www.figma.com/design/cshzRIFsmi68c5zaYjmAkV/Leafresh?node-id=0-1&node-type=canvas&t=bygWPQjgByMEqgFO-0)
 
-![image](https://github.com/user-attachments/assets/f0658911-25d1-4deb-ab75-27d33daf84fd)
+![image](https://github.com/user-attachments/assets/71d76f8b-4634-4510-8864-593704420f98)
 
 ---
 
