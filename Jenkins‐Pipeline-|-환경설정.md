@@ -65,36 +65,43 @@ docker logs [ Container-Id ]
 * Install에 체크 | 2번
 
 * Install 버튼클릭 | 3번 
-<br>
+<br><br>
 
 ### 2. Tools 세팅
 
 * Gradle 설정
 <img width="600" alt="스크린샷 2024-09-30 오전 10 30 16" src="https://github.com/user-attachments/assets/6c87797f-9a14-4df6-9c5b-b3210be47cf8">
-<br>
+<br><br>
 
 * Docker 설정
 <img width="600" alt="스크린샷 2024-09-30 오전 10 37 05" src="https://github.com/user-attachments/assets/33a62b01-dfc1-49fe-a5f0-ec18077133e7">
-<br>
+<br><br>
 
 ### 3. Credentials 세팅
 
 * Domains의 (global)클릭
 <img width="600" alt="스크린샷 2024-09-30 오전 10 38 58" src="https://github.com/user-attachments/assets/2a0f90fa-8fb2-4003-864d-08e2660d24d2">
-<br>
+<br><br>
 
 * Add Credentials 클릭
 <img width="600" alt="스크린샷 2024-09-30 오전 10 41 20" src="https://github.com/user-attachments/assets/66d83bfc-7284-48c8-8cce-cc2986a9be60">
-<br>
+<br><br>
 
 * Docker Hub Push를 위한 Docker계정 입력
 <img width="600" alt="스크린샷 2024-09-30 오전 10 42 46" src="https://github.com/user-attachments/assets/0aa0cc98-ba06-4707-bfb5-30b931f36cf0">
-<br>
+<br><br>
 
 * Github Clone & Webhooks를 위한 SSH Key 등록
 <img width="600" alt="스크린샷 2024-09-30 오전 10 45 20" src="https://github.com/user-attachments/assets/673ad47d-9638-41b9-99a2-3b8c3ad04b68">
-<br>
+<br><br>
 
-<img width="600" alt="스크린샷 2024-09-30 오전 10 47 43" src="https://github.com/user-attachments/assets/dbe91a80-6742-4ae4-8ca5-8d70b8199367">
-<br>
+<img width="600" alt="스크린샷 2024-09-30 오전 10 47 43" src="https://github.com/user-attachments/assets/b38c016d-218d-400e-a798-8ab6d2b514a6">
+<br><br>
 
+* Spring Backend 실행을 위한 Yml 파일 등록
+<img width="600" alt="스크린샷 2024-09-30 오전 10 49 39" src="https://github.com/user-attachments/assets/628992fb-42d0-4772-96c3-8b34b2ccf8a2">
+<br><br>
+
+* Credentials 세팅완료!
+<img width="600" alt="스크린샷 2024-09-30 오전 10 49 46" src="https://github.com/user-attachments/assets/794302fa-1098-4a58-8d8e-21860d14dc5e">
+<br><br>
