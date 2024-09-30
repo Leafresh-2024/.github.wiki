@@ -1,5 +1,4 @@
-![tech stack](https://github.com/user-attachments/assets/8a5509ad-df99-4255-b6be-39e86d557f59)
-
+![leafresh-stack](https://github.com/user-attachments/assets/227e6c9f-97db-4ea1-8491-47d52a167b03)
 
 ---
 
