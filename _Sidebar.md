@@ -21,6 +21,7 @@
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins%E2%80%90Pipeline-%7C-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95">Jenkins | 환경설정</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Jenkins%E2%80%90Pipeline-%7C-Pipeline-Script">Jenkins | Pipeline Script</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Policy-Definition">Policy Definition | 정책정의서 1</a></li>
+<li><a href="https://github.com/Leafresh-2024/.github/wiki/SSL-%7C-%EB%B3%B4%EC%95%88-%EC%86%8C%EC%BC%93-%EA%B3%84%EC%B8%B5">SSL | 보안 소켓 계층</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Style-Guide">Style Guide | 스타일 가이드</a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Table-Specification">Table Specification | 테이블 정의서 </a></li>
 <li><a href="https://github.com/Leafresh-2024/.github/wiki/Tech-Stack">Tech Stack | 기술 스텍</a></li>
